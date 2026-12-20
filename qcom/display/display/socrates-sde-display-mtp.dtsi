@@ -133,6 +133,13 @@
 };
 
 &soc {
+	charge_screen: charge-screen {
+		panel = <&dsi_m11_42_02_0a_dsc_cmd
+			&dsi_r66451_amoled_video>;
+	};
+};
+
+&soc {
 	thermal_screen: thermal-screen {
 		panel = <&dsi_m11_42_02_0a_dsc_cmd
 			&dsi_r66451_amoled_video>;
